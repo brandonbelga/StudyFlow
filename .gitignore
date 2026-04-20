@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# environment files (optional future use)
+.env
+
+# output files (optional)
+outputs/
