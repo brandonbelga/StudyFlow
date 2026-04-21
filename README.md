@@ -1,27 +1,53 @@
-# Study Efficiency Analytics System
+# StudyFlow — Study Intelligence System
 
-## Overview
-A personal data-driven system that analyzes study behavior, detects inefficiencies, and provides actionable recommendations to reduce study time while improving performance.
+## 🚀 Live Demo
+[Try the App](https://your-streamlit-link)
 
-## Features
-- Tracks study time, phone usage, and sleep
-- Generates productivity scores
-- Detects behavioral patterns
-- Produces weekly PDF reports
-- Visualizes study habits with graphs
-- Provides personalized recommendations
+---
 
-## Tech Stack
-- Python
-- Pandas
-- Matplotlib
-- FPDF
+## 🧠 What is StudyFlow?
+StudyFlow analyzes study habits and turns them into actionable insights to improve efficiency.
 
-## Example Insight
-"Reduce phone usage by 30% to improve efficiency"
+---
 
-## Goal
-To optimize study efficiency using data-driven behavioral analysis.
+## 🎯 Problem
+Students study inefficiently without understanding:
+- phone distractions
+- sleep impact
+- productivity patterns
 
-## Author
+---
+
+## 💡 Solution
+StudyFlow tracks behavior and provides:
+- productivity scoring
+- weekly reports
+- recommendations
+- visual dashboards
+
+---
+
+## 📊 Features
+- Real-time tracking
+- Data visualization
+- Pattern detection
+- Recommendation engine
+
+---
+
+## 📈 Example Insight
+“Reducing phone usage by 30% improves productivity.”
+
+---
+
+## 🛠 Tech Stack
+Python · Streamlit · Pandas · Matplotlib · Scikit-learn
+
+---
+
+## 👤 Author
 Brandon Zhu
+
+## 📊 Dashboard Preview
+
+![Dashboard](assets/dashboard.png)

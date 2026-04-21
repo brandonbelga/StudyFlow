@@ -21,3 +21,5 @@ def plot_dashboard(data):
     plt.title("Study vs Phone Usage Over Time")
     plt.legend()
     plt.show()
+
+    
